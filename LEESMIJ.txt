@@ -1,0 +1,27 @@
+AETHER • ECHOES OF THE SKY  |  0.1  |  Chrome / desktop
+
+Pak alles uit en dubbelklik op index.html. De losse Aether.html bevat dezelfde game.
+Geen installatie, externe assets, server of netwerk vereist. Klik op Geluid uit voor audio.
+
+Enter: begin. WASD / pijlen of klik: vliegen. Shift: versnellen. E: oppakken of uitdagen.
+Spatie boven land: landen / opstijgen. Tijdens het rusten herstelt het team.
+G: Retro / Modern / Hybrid HD. H of Esc: pauze en uitleg. De modi verschillen in
+paletgebruik, resolutie, begroeiing, licht en tekenstijl. Hybrid HD gebruikt getekende
+2D-lagen met parallax, geen vrije 3D-camera. Op grotere schermen gebruikt Hybrid HD
+tot 2560×1440 en schaalt terug naar 1280×720 bij een gemeten gemiddelde onder 34 FPS.
+De sprites blijven pixel art. Je voortgang geldt alleen voor de huidige sessie.
+
+Begin met de scherf rechts, vlieg dan verder oostwaarts naar de eerste wachter.
+Rode vijanden achtervolgen je als hun kracht ten minste gelijk is aan die van je team.
+Grijze kan je met E uitdagen. Zoek 6 van 10 scherven en win 3 gevechten. Het paarse
+oog in het zuidoosten is Nox. Achteraf kun je de rest van de wereld verkennen.
+
+Gevecht: klik of kies 1–5. Eén kaart per held per ronde, in een volgorde naar keuze.
+De hand wordt aangevuld uit de kaarten van helden die nog aan de beurt zijn.
+Kael: schade. Lyra: genezing. Veyr: combinaties. Benut het getoonde aanvalsgetal
+om schild op te bouwen. Energie en leven zijn van het team. Na 4 kaarten kun je
+met N eenmaal per gevecht Nova activeren. Q: ontsnappen. 1×/2×/3×: snelheid.
+
+Bestanden: world.js landschap en schermlagen; play.js invoer en spelregels;
+cast.png 96×96 per frame; flight.png 64×64; sigils.png 36×36 per symbool.
+art.py is een optionele spritegenerator (Python + Pillow); niet nodig om te spelen.
